@@ -1,0 +1,9 @@
+{
+  "id": "userathost",
+  "name": "User@Host Widget",
+  "version": "0.1.0",
+  "author": "enqack",
+  "type": "widget",
+  "description": "Widget displaying current user and hostname with detailed stats popup",
+  "component": "ui/main.qml"
+}
